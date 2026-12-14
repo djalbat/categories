@@ -1,4 +1,5 @@
 
 
-            statement  ::=  argument ":" argument "⟶" argument ( "in" argument )? (-12) ;
+            statement  ::=  argument ":" argument "⟶" argument ( "in" argument )? - CATEGORIES_MORPHISM_IN ;
+
 

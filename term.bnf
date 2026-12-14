@@ -1,12 +1,15 @@
 
 
-                term  ::=  ( ( "𝘪𝘥𝘦𝘯𝘵𝘪𝘵𝘺"? "𝘮𝘰𝘳𝘱𝘩𝘪𝘴𝘮" ) | "𝘰𝘣𝘫𝘦𝘤𝘵" ) "𝘰𝘧" ` argument     (42)
+                term  ::=  ( "𝘥𝘰𝘮𝘢𝘪𝘯" | "𝘤𝘰𝘥𝘰𝘮𝘢𝘪𝘯" ) ` <NO_WHITESPACE>"(" argument ")"   - CATEGORIES_DOMAIN_OR_CODOMAIN
 
-                        |  ( "𝘥𝘰𝘮𝘢𝘪𝘯" | "𝘤𝘰𝘥𝘰𝘮𝘢𝘪𝘯" )<NO_WHITESPACE>"(" ` argument ")"   (-50)
+                        |  ( "𝘪𝘥𝘦𝘯𝘵𝘪𝘵𝘺"? "𝘮𝘰𝘳𝘱𝘩𝘪𝘴𝘮" ) "𝘰𝘧" ` argument                    - CATEGORIES_MORPHISM_OF
 
-                        |  "𝘪𝘥_" ` <NO_WHITESPACE>argument                              (-51)
+                        |  "𝘰𝘣𝘫𝘦𝘤𝘵" "𝘰𝘧" ` argument                                      - CATEGORIES_OBJECT_OF
 
-                        |  argument ";" ` argument                                      (-49)
+                        |  "𝘪𝘥_" ` <NO_WHITESPACE>argument                               - CATEGORIES_ID
+
+                        |  argument ";" ` argument                                       - CATEGORIES_COMPOSITION
 
                         ;
+
 
